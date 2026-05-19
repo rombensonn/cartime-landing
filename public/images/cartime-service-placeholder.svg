@@ -1,0 +1,30 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#202428"/>
+  <rect x="86" y="88" width="1028" height="640" rx="18" fill="#2B3035"/>
+  <rect x="118" y="122" width="964" height="574" rx="10" fill="#343A40"/>
+  <path d="M118 284H1082" stroke="#4A525A" stroke-width="18"/>
+  <path d="M248 122V696" stroke="#49515A" stroke-width="16"/>
+  <path d="M952 122V696" stroke="#49515A" stroke-width="16"/>
+  <rect x="384" y="164" width="432" height="84" rx="8" fill="#151719"/>
+  <text x="600" y="217" text-anchor="middle" fill="#F07818" font-family="Arial, sans-serif" font-size="42" font-weight="800">CarTime</text>
+  <path d="M236 551C260 474 327 422 407 422H754C826 422 889 466 916 532L944 601H214L236 551Z" fill="#EDEDE9"/>
+  <path d="M350 423L410 332H724L806 423H350Z" fill="#BFD1DB"/>
+  <path d="M420 350H548V423H372L420 350Z" fill="#6F8B9A"/>
+  <path d="M570 350H704L770 423H570V350Z" fill="#6F8B9A"/>
+  <path d="M244 552H910" stroke="#151719" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="362" cy="607" r="72" fill="#151719"/>
+  <circle cx="362" cy="607" r="34" fill="#F07818"/>
+  <circle cx="783" cy="607" r="72" fill="#151719"/>
+  <circle cx="783" cy="607" r="34" fill="#F07818"/>
+  <rect x="202" y="594" width="750" height="28" rx="14" fill="#151719"/>
+  <path d="M838 312L936 258" stroke="#F07818" stroke-width="14" stroke-linecap="round"/>
+  <path d="M896 330L1003 330" stroke="#F07818" stroke-width="14" stroke-linecap="round"/>
+  <rect x="92" y="748" width="236" height="70" rx="10" fill="#151719"/>
+  <rect x="356" y="748" width="236" height="70" rx="10" fill="#151719"/>
+  <rect x="620" y="748" width="236" height="70" rx="10" fill="#151719"/>
+  <rect x="884" y="748" width="224" height="70" rx="10" fill="#151719"/>
+  <text x="210" y="793" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="700">диагностика</text>
+  <text x="474" y="793" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="700">ремонт</text>
+  <text x="738" y="793" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="700">шиномонтаж</text>
+  <text x="996" y="793" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="24" font-weight="700">сход-развал</text>
+</svg>

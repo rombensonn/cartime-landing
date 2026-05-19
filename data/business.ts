@@ -1,0 +1,42 @@
+export const business = {
+  name: "CarTime",
+  tagline: "автосервис в Химках",
+  phone: "+7 (985) 456-33-00",
+  phoneHref: "tel:+79854563300",
+  whatsappHref:
+    "https://wa.me/79854563300?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20CarTime",
+  address: "Московская область, Химки, улица Пожарского, с22",
+  region: "Московская область",
+  city: "Химки",
+  streetAddress: "улица Пожарского, с22",
+  workingHours: "ежедневно с 09:00 до 21:00",
+  openingHoursSchema: "Mo-Su 09:00-21:00",
+  yandexMapsUrl: "https://yandex.ru/maps/-/CPszMTit",
+  routeUrl: "https://yandex.ru/maps/-/CPszMTit",
+  rating: "4,5",
+  ratingValue: 4.5,
+  reviewCount: 24,
+  reviewsPublished: 15,
+  priceRange: "₽₽",
+  payments: ["карта", "СБП", "наличные", "банковский перевод"],
+  features: [
+    "Предварительная запись",
+    "Парковка",
+    "Wi-Fi",
+    "Туалет",
+    "Доступный вход",
+    "Можно с животными",
+    "Гарантия",
+    "Выездная диагностика",
+    "Выездной шиномонтаж",
+    "Ремонт коммерческого транспорта",
+  ],
+} as const;
+
+export const navItems = [
+  { label: "Услуги", href: "#services" },
+  { label: "Цены", href: "#pricing" },
+  { label: "Как работаем", href: "#process" },
+  { label: "Отзывы", href: "#reviews" },
+  { label: "Контакты", href: "#contacts" },
+] as const;
